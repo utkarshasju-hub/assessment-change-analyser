@@ -1,0 +1,342 @@
+State,District,menstrual_hygiene,women_10yr_school,improved_sanitation,clean_fuel,electricity,child_marriage,women_literate
+Andaman and Nicobar Island,Nicobar,100.0,53.5,83.5,56.9,97.9,11.4,87.5
+Andaman and Nicobar Island,North & Middle Andaman,100.0,41.0,86.4,61.3,93.2,15.4,84.0
+Andaman and Nicobar Island,South Andaman,98.2,57.5,89.3,91.9,99.6,17.1,86.7
+Andhra Pradesh,Anantapur,95.0,31.3,71.3,86.4,99.6,37.3,63.6
+Andhra Pradesh,Chittoor,94.7,40.3,74.6,86.6,99.7,28.1,69.3
+Andhra Pradesh,East Godavari,71.0,43.2,77.7,80.3,98.8,26.0,77.9
+Andhra Pradesh,Guntur,88.0,32.6,83.4,91.7,99.2,35.4,68.5
+Andhra Pradesh,Krishna,92.6,46.2,79.1,89.8,99.6,25.3,76.9
+Andhra Pradesh,Kurnool,78.9,33.4,73.5,78.1,99.9,36.9,57.0
+Andhra Pradesh,Prakasam,86.6,34.5,78.4,90.8,99.3,37.3,62.8
+Andhra Pradesh,Sri Potti Sriramulu Nellore,84.0,38.7,81.8,84.6,99.1,23.8,70.5
+Andhra Pradesh,Srikakulam,78.0,42.5,71.6,74.7,99.9,25.4,64.3
+Andhra Pradesh,Visakhapatnam,85.7,46.0,77.8,72.9,99.6,25.4,69.5
+Andhra Pradesh,Vizianagaram,72.5,37.6,61.7,60.3,99.5,33.7,58.3
+Andhra Pradesh,West Godavari,84.4,46.5,80.8,86.8,99.3,22.1,77.0
+Andhra Pradesh,Y.S.R.,92.5,40.0,85.4,94.3,99.8,25.6,63.8
+Assam,Baksa,67.0,27.8,68.9,35.2,98.1,24.9,74.8
+Assam,Barpeta,61.5,31.7,63.7,38.7,88.9,40.1,74.8
+Assam,Biswanath,70.9,23.0,76.6,35.0,91.1,25.3,69.2
+Assam,Bongaigaon,69.0,28.6,72.5,49.8,97.0,41.7,75.8
+Assam,Cachar,57.8,25.8,57.6,43.0,81.7,29.9,77.2
+Assam,Charaideo,68.7,26.2,75.9,27.3,91.7,22.6,71.9
+Assam,Chirang,63.5,23.0,77.1,44.5,97.8,30.9,71.5
+Assam,Darrang,62.2,27.5,67.9,30.1,89.5,42.8,75.6
+Assam,Dhemaji,74.7,43.6,70.8,21.6,95.0,32.0,81.5
+Assam,Dhubri,48.8,20.4,61.8,40.7,92.5,50.8,69.5
+Assam,Dibrugarh,79.8,33.7,75.3,44.7,94.4,23.0,76.6
+Assam,Dima Hasao,79.1,42.4,83.8,48.2,95.9,16.5,87.7
+Assam,Goalpara,64.5,23.4,75.3,36.3,89.6,41.8,74.1
+Assam,Golaghat,70.6,27.9,73.1,33.1,96.4,20.7,75.1
+Assam,Hailakandi,56.1,25.3,60.0,35.2,91.2,32.9,82.2
+Assam,Hojai,64.6,23.1,63.1,52.0,96.3,30.9,83.2
+Assam,Jorhat,76.7,42.9,80.4,48.3,95.1,24.9,85.1
+Assam,Kamrup Metropolitan,86.3,49.1,65.2,85.1,99.2,21.9,86.0
+Assam,Kamrup,62.1,39.2,68.7,57.4,94.8,21.9,79.6
+Assam,Karbi Anglong,77.6,30.3,75.2,33.4,97.0,26.1,78.8
+Assam,Karimganj,59.8,19.6,61.5,39.6,87.1,27.7,80.7
+Assam,Kokrajhar,72.3,27.5,72.2,43.3,93.9,36.2,73.7
+Assam,Lakhimpur,79.7,42.1,74.2,36.1,97.2,36.3,83.9
+Assam,Majuli,75.4,41.7,65.6,19.3,93.5,25.5,83.4
+Assam,Morigaon,69.1,24.5,62.3,37.6,89.5,39.1,78.7
+Assam,Nagaon,58.4,22.1,66.1,38.6,94.5,42.6,78.4
+Assam,Nalbari,74.0,41.6,68.1,51.1,94.7,28.1,83.9
+Assam,Sivasagar,75.7,47.1,82.3,45.5,97.0,27.9,86.6
+Assam,Sonitpur,63.4,24.3,72.2,45.8,88.2,24.0,76.9
+Assam,South Salmara Mancachar,60.6,20.9,59.0,28.5,79.5,44.7,63.5
+Assam,Tinsukia,74.6,25.6,66.7,40.9,95.7,19.8,70.5
+Assam,Udalguri,61.8,23.8,73.8,34.0,95.5,32.0,70.0
+Assam,West Karbi Anglong,77.3,21.7,76.7,17.7,94.7,21.3,73.9
+Bihar,Araria,36.4,16.8,32.2,15.2,96.2,52.0,43.7
+Bihar,Arwal,54.5,32.9,43.4,29.3,97.4,37.5,62.5
+Bihar,Aurangabad,68.4,36.9,47.1,38.9,97.7,27.3,67.6
+Bihar,Banka,62.8,22.6,38.2,32.3,96.2,49.4,55.7
+Bihar,Begusarai,70.7,34.1,62.2,45.2,96.2,49.5,62.3
+Bihar,Bhagalpur,75.6,35.1,60.9,49.2,94.5,42.4,65.6
+Bihar,Bhojpur,60.8,34.6,45.9,42.9,97.9,31.2,64.1
+Bihar,Buxar,56.6,33.3,52.4,44.7,98.5,30.8,68.1
+Bihar,Darbhanga,57.5,22.7,48.7,41.6,97.2,45.1,49.4
+Bihar,Gaya,72.8,30.7,44.4,34.7,97.9,42.8,59.4
+Bihar,Gopalganj,63.8,32.9,60.1,39.4,96.2,28.0,63.3
+Bihar,Jamui,63.1,20.6,37.6,40.2,97.9,51.9,48.7
+Bihar,Jehanabad,53.2,30.5,45.5,34.3,99.3,41.6,63.2
+Bihar,Kaimur (Bhabua),58.9,29.5,59.1,29.0,96.7,27.1,66.0
+Bihar,Katihar,49.5,19.8,44.6,16.9,92.0,49.4,49.7
+Bihar,Khagaria,50.5,26.6,65.0,33.2,94.5,44.9,51.8
+Bihar,Kishanganj,39.8,15.0,52.4,15.3,95.8,36.6,48.0
+Bihar,Lakhisarai,64.9,30.0,51.6,42.6,98.0,56.1,57.9
+Bihar,Madhepura,49.6,23.2,34.6,13.4,97.0,52.0,47.6
+Bihar,Madhubani,57.4,26.5,38.2,40.0,98.6,39.2,53.2
+Bihar,Munger,80.2,44.4,62.8,59.4,98.4,34.7,69.5
+Bihar,Muzaffarpur,67.8,33.8,55.2,41.5,96.6,32.9,63.0
+Bihar,Nalanda,64.4,28.8,52.5,41.0,98.9,42.0,56.1
+Bihar,Nawada,65.7,37.3,47.9,40.7,97.4,43.3,62.1
+Bihar,Pashchim Champaran,42.9,21.6,43.3,31.4,93.5,39.1,52.5
+Bihar,Patna,74.3,43.6,61.0,64.6,99.0,26.6,67.6
+Bihar,Purba Champaran,41.5,20.1,48.3,44.2,94.8,49.2,50.2
+Bihar,Purnia,51.5,19.2,35.6,19.3,92.4,51.2,47.5
+Bihar,Rohtas,72.3,42.6,69.0,47.4,98.5,30.3,76.5
+Bihar,Saharsa,43.5,20.9,40.5,25.2,97.2,51.0,43.1
+Bihar,Samastipur,58.7,26.5,48.8,36.1,95.7,49.8,54.3
+Bihar,Saran,59.0,35.5,37.2,36.8,93.6,26.2,65.6
+Bihar,Sheikhpura,68.1,28.3,54.2,40.3,97.3,46.1,55.0
+Bihar,Sheohar,57.3,21.0,57.9,31.3,97.6,34.6,52.5
+Bihar,Sitamarhi,47.6,19.2,50.7,40.5,93.1,46.8,51.7
+Bihar,Siwan,55.8,38.9,47.7,48.0,95.3,21.3,70.9
+Bihar,Supaul,55.4,16.2,50.7,15.0,97.3,55.9,42.1
+Bihar,Vaishali,68.2,34.0,52.6,40.9,96.5,44.9,62.4
+Dadra & Nagar Haveli and Daman & Diu,Dadra & Nagar Haveli,96.3,31.5,63.1,74.3,99.7,30.0,72.8
+Dadra & Nagar Haveli and Daman & Diu,Daman,86.3,42.9,67.1,92.1,99.5,22.8,85.9
+Dadra & Nagar Haveli and Daman & Diu,Diu,89.0,52.7,89.7,85.3,100.0,2.3,90.8
+Goa,North Goa,97.3,72.0,87.7,96.7,100.0,7.5,92.4
+Goa,South Goa,96.2,70.9,88.2,96.2,100.0,3.9,93.8
+Gujarat,Ahmedabad,66.4,42.7,86.4,89.7,99.5,17.5,81.5
+Gujarat,Amreli,73.8,27.2,73.3,65.6,99.6,10.5,77.2
+Gujarat,Anand,69.1,32.2,82.1,65.1,98.0,28.0,75.9
+Gujarat,Aravali,52.5,34.7,56.3,47.9,96.5,27.0,71.9
+Gujarat,Banaskantha,52.7,17.6,53.9,45.6,91.1,37.3,63.7
+Gujarat,Bharuch,63.6,31.5,77.7,60.2,98.2,16.8,74.0
+Gujarat,Bhavnagar,64.5,26.3,72.9,59.8,96.9,18.0,74.2
+Gujarat,Botad,72.1,22.0,72.0,63.0,99.3,13.0,71.8
+Gujarat,Chhota Udaipur,44.0,20.3,53.0,25.7,95.3,27.5,53.2
+Gujarat,Dahod,45.1,23.1,35.9,26.8,89.3,29.9,56.1
+Gujarat,Devbhumi Dwarka,65.9,15.8,73.4,61.2,98.7,11.6,66.1
+Gujarat,Gandhinagar,69.3,37.9,84.6,76.9,97.8,32.6,81.8
+Gujarat,Gir Somnath,74.1,30.8,74.3,46.8,99.5,9.9,73.1
+Gujarat,Jamnagar,75.0,35.3,86.6,81.6,98.9,6.8,83.1
+Gujarat,Junagadh,75.2,35.0,81.7,67.2,99.3,11.2,82.8
+Gujarat,Kachchh,59.1,24.1,85.8,67.2,99.2,19.0,75.6
+Gujarat,Kheda,65.3,24.2,63.3,48.0,96.9,49.2,70.9
+Gujarat,Mahesana,44.5,32.6,72.1,63.1,97.7,32.3,75.1
+Gujarat,Mahisagar,59.4,33.9,44.4,47.4,95.2,30.7,70.9
+Gujarat,Morbi,66.2,35.4,80.1,73.6,99.9,8.9,82.4
+Gujarat,Narmada,52.5,22.6,54.6,31.3,92.7,29.5,67.3
+Gujarat,Navsari,77.2,47.7,80.1,70.2,98.7,15.7,84.1
+Gujarat,Panchmahal,61.8,28.4,58.9,43.6,95.5,34.1,71.7
+Gujarat,Patan,56.9,22.6,73.1,62.6,98.3,35.4,71.1
+Gujarat,Porbandar,71.7,35.9,85.7,76.9,99.8,10.0,84.3
+Gujarat,Rajkot,84.5,42.6,85.4,83.6,99.6,12.1,84.7
+Gujarat,Sabarkantha,68.4,31.1,61.0,58.7,95.3,27.0,74.5
+Gujarat,Surat,78.2,44.0,82.0,88.6,99.3,13.1,84.2
+Gujarat,Surendranagar,52.8,23.3,63.8,56.9,99.4,19.5,75.1
+Gujarat,Tapi,63.7,32.5,70.2,45.5,97.6,25.3,72.0
+Gujarat,The Dangs,57.4,20.7,71.7,23.4,95.9,30.2,68.9
+Gujarat,Vadodara,72.4,46.4,85.6,78.1,97.3,22.8,84.6
+Gujarat,Valsad,84.9,45.6,85.3,73.1,98.6,19.4,82.9
+Himachal Pradesh,Bilaspur,94.4,64.2,80.8,35.8,100.0,10.0,91.2
+Himachal Pradesh,Chamba,87.3,50.9,86.5,35.0,99.1,3.8,84.1
+Himachal Pradesh,Hamirpur,94.3,76.1,85.5,44.7,99.7,3.5,94.8
+Himachal Pradesh,Kangra,89.0,69.9,73.3,49.1,99.7,1.5,94.4
+Himachal Pradesh,Kinnaur,95.9,56.1,80.1,70.4,99.6,27.9,89.1
+Himachal Pradesh,Kullu,85.7,54.4,81.2,65.0,99.2,8.7,87.4
+Himachal Pradesh,Lahul and Spiti,90.9,55.9,61.7,71.7,99.8,11.2,86.2
+Himachal Pradesh,Mandi,92.4,71.8,87.0,38.6,99.5,6.3,94.0
+Himachal Pradesh,Shimla,93.4,69.7,87.3,78.0,100.0,6.1,93.4
+Himachal Pradesh,Sirmaur,92.9,55.6,84.3,46.8,99.2,5.0,84.9
+Himachal Pradesh,Solan,94.4,62.3,81.8,62.5,99.2,13.3,91.0
+Himachal Pradesh,Una,93.7,66.8,81.4,46.2,98.5,1.6,92.5
+Jammu and Kashmir,Anantnag,74.2,52.8,84.7,76.5,98.7,2.5,74.7
+Jammu and Kashmir,Badgam,75.3,48.2,77.0,71.1,99.5,1.5,74.1
+Jammu and Kashmir,Bandipore,64.4,35.9,66.8,77.9,99.0,1.8,66.6
+Jammu and Kashmir,Baramula,62.0,35.9,77.7,76.5,98.7,3.8,67.9
+Jammu and Kashmir,Doda,68.8,46.8,70.9,42.4,99.6,11.0,69.2
+Jammu and Kashmir,Ganderbal,69.8,34.3,78.4,84.4,99.5,5.3,64.0
+Jammu and Kashmir,Jammu,95.3,70.8,81.2,87.9,100.0,5.3,91.5
+Jammu and Kashmir,Kathua,85.4,64.9,75.4,68.5,99.7,1.4,87.7
+Jammu and Kashmir,Kishtwar,70.8,48.0,59.6,50.6,88.8,7.2,71.3
+Jammu and Kashmir,Kulgam,75.9,42.4,80.5,40.3,99.8,3.7,70.9
+Jammu and Kashmir,Kupwara,48.7,44.9,67.7,62.0,99.3,3.1,76.0
+Jammu and Kashmir,Pulwama,85.1,49.4,91.6,76.6,99.1,0.5,76.6
+Jammu and Kashmir,Punch,76.0,46.8,66.7,44.6,99.7,5.4,79.3
+Jammu and Kashmir,Rajouri,53.1,46.4,63.3,42.8,100.0,12.2,79.4
+Jammu and Kashmir,Ramban,58.5,35.5,48.9,35.8,97.4,5.5,62.2
+Jammu and Kashmir,Reasi,59.7,41.9,62.7,35.2,99.9,9.6,68.2
+Jammu and Kashmir,Samba,85.5,60.6,78.8,73.0,99.8,6.3,84.8
+Jammu and Kashmir,Shupiyan,69.8,55.2,86.5,66.1,99.9,2.1,80.8
+Jammu and Kashmir,Srinagar,84.8,60.5,86.8,98.4,100.0,1.7,78.4
+Jammu and Kashmir,Udhampur,74.7,43.7,69.8,55.1,99.9,6.1,77.3
+Karnataka,Bagalkot,65.9,37.7,51.3,56.6,98.9,38.7,69.7
+Karnataka,Bangalore Rural,97.6,56.3,88.8,93.6,99.2,14.1,83.8
+Karnataka,Bangalore,98.5,70.1,90.4,97.2,98.8,14.5,87.3
+Karnataka,Belgaum,75.3,47.8,67.7,74.8,99.1,32.8,74.0
+Karnataka,Bellary,85.0,39.9,64.1,76.2,98.9,22.2,64.4
+Karnataka,Bidar,81.6,45.0,56.5,65.2,98.8,19.2,73.8
+Karnataka,Bijapur,71.9,37.1,44.8,60.6,97.6,39.2,66.6
+Karnataka,Chamarajanagar,94.1,41.7,75.2,89.0,98.7,19.3,72.4
+Karnataka,Chikkaballapura,96.2,48.0,84.9,89.4,99.9,27.1,76.3
+Karnataka,Chikmagalur,93.1,48.3,92.3,79.0,99.3,19.5,82.9
+Karnataka,Chitradurga,85.5,48.3,63.1,80.6,99.8,20.7,75.6
+Karnataka,Dakshina Kannada,93.9,62.8,97.1,82.0,99.8,4.9,92.7
+Karnataka,Davanagere,80.2,47.1,83.3,79.1,98.8,19.1,76.0
+Karnataka,Dharwad,81.0,51.4,79.3,79.1,99.4,17.8,81.8
+Karnataka,Gadag,68.3,45.1,55.2,56.3,98.6,27.7,70.7
+Karnataka,Gulbarga,68.9,42.0,36.5,58.5,99.4,29.8,68.2
+Karnataka,Hassan,92.0,51.3,87.9,86.1,99.3,16.2,82.0
+Karnataka,Haveri,75.8,40.0,68.9,60.7,99.1,16.5,71.5
+Karnataka,Kodagu,94.2,58.9,93.9,78.3,98.7,12.8,88.5
+Karnataka,Kolar,93.7,55.0,89.2,89.9,99.5,26.7,78.3
+Karnataka,Koppal,67.8,34.4,58.8,47.4,99.2,27.1,59.8
+Karnataka,Mandya,87.3,52.5,86.7,90.5,98.4,13.1,78.3
+Karnataka,Mysore,90.6,49.6,86.4,94.7,99.5,17.5,78.9
+Karnataka,Raichur,68.8,31.7,53.0,64.9,99.7,21.9,54.3
+Karnataka,Ramanagara,99.5,54.5,89.6,92.0,99.6,11.8,82.7
+Karnataka,Shimoga,86.3,49.1,85.4,85.7,99.5,11.1,79.8
+Karnataka,Tumkur,94.5,58.9,86.1,85.3,99.6,24.8,81.9
+Karnataka,Udupi,95.5,55.4,94.5,67.8,99.6,4.4,90.3
+Karnataka,Uttara Kannada,93.9,49.2,89.6,73.4,99.1,11.6,84.3
+Karnataka,Yadgir,67.9,26.4,37.4,48.8,99.0,33.2,48.1
+Kerala,Alappuzha,93.1,78.8,99.2,79.2,99.9,3.8,99.7
+Kerala,Ernakulam,94.5,83.8,99.3,88.4,100.0,2.9,99.3
+Kerala,Idukki,92.6,73.2,97.5,54.3,99.0,7.1,94.4
+Kerala,Kannur,96.8,74.1,99.5,70.4,99.7,5.4,99.1
+Kerala,Kasaragod,93.9,68.3,98.9,73.5,99.5,4.7,95.9
+Kerala,Kollam,99.4,80.6,97.5,80.1,99.8,1.8,98.2
+Kerala,Kottayam,94.1,85.8,98.6,72.5,99.6,1.6,99.7
+Kerala,Kozhikode,96.5,84.3,99.6,73.8,99.6,4.2,99.1
+Kerala,Malappuram,88.7,69.5,99.9,59.0,99.7,15.3,99.2
+Kerala,Palakkad,87.5,63.2,99.0,67.5,98.9,14.1,94.4
+Kerala,Pathanamthitta,97.9,84.5,98.9,60.1,99.6,0.0,99.7
+Kerala,Thiruvananthapuram,98.1,83.1,95.4,72.2,99.9,6.2,98.5
+Kerala,Thrissur,87.5,79.2,99.5,76.3,100.0,1.0,99.4
+Kerala,Wayanad,84.9,68.0,97.6,55.7,97.0,8.4,93.7
+Ladakh,Kargil,74.4,50.3,42.3,58.1,99.1,2.5,77.2
+Ladakh,Leh (Ladakh),83.0,49.8,42.4,93.5,99.8,2.5,76.4
+Maharashtra,Ahmednagar,84.2,45.7,79.5,77.4,94.5,26.9,86.2
+Maharashtra,Akola,79.7,52.7,69.5,75.5,97.6,13.5,87.5
+Maharashtra,Amravati,83.0,55.0,75.7,71.7,99.1,9.8,87.8
+Maharashtra,Aurangabad,77.3,48.4,69.1,78.4,97.0,35.8,83.1
+Maharashtra,Bhandara,93.1,53.9,81.8,71.4,98.8,1.5,89.1
+Maharashtra,Bid,70.7,38.6,66.4,54.4,94.8,43.7,76.3
+Maharashtra,Buldana,74.8,41.8,68.9,69.2,97.1,24.1,79.9
+Maharashtra,Chandrapur,84.1,57.5,77.3,85.1,98.9,9.0,87.8
+Maharashtra,Dhule,60.7,40.8,58.9,65.1,96.0,40.5,68.8
+Maharashtra,Gadchiroli,80.9,42.3,62.4,60.5,95.8,10.1,79.4
+Maharashtra,Gondiya,88.6,54.1,74.3,68.0,98.2,6.5,87.5
+Maharashtra,Hingoli,77.2,33.2,69.0,53.1,98.1,37.1,76.5
+Maharashtra,Jalgaon,70.1,40.8,59.7,79.5,96.8,28.0,76.5
+Maharashtra,Jalna,71.8,34.3,63.6,56.4,95.7,35.0,71.8
+Maharashtra,Kolhapur,91.9,53.8,82.0,84.7,98.8,21.0,90.7
+Maharashtra,Latur,81.0,40.7,72.5,78.5,97.2,31.0,83.3
+Maharashtra,Mumbai Suburban,96.2,65.7,62.6,98.7,99.2,10.0,91.6
+Maharashtra,Mumbai,99.1,71.1,58.6,98.3,99.6,4.5,94.3
+Maharashtra,Nagpur,88.5,67.6,88.9,96.0,99.5,7.1,94.6
+Maharashtra,Nanded,76.8,31.6,68.0,64.5,96.4,32.2,71.9
+Maharashtra,Nandurbar,47.5,29.9,54.1,40.3,96.2,24.0,57.7
+Maharashtra,Nashik,79.3,42.6,68.3,72.5,95.3,29.6,80.0
+Maharashtra,Osmanabad,86.5,41.5,71.2,69.7,96.8,36.6,83.7
+Maharashtra,Palghar,83.8,48.3,75.1,75.0,97.7,14.6,77.6
+Maharashtra,Parbhani,75.3,28.8,60.1,54.8,96.8,48.0,73.4
+Maharashtra,Pune,94.6,61.2,79.6,89.5,99.4,24.0,89.0
+Maharashtra,Raigarh,89.6,45.0,74.8,83.3,97.9,16.0,79.2
+Maharashtra,Ratnagiri,84.6,41.2,85.6,58.1,99.2,4.4,87.2
+Maharashtra,Sangli,87.4,54.6,84.7,87.3,98.2,27.0,90.3
+Maharashtra,Satara,87.2,48.3,78.7,82.1,97.9,18.1,87.2
+Maharashtra,Sindhudurg,89.4,49.4,87.9,66.0,99.4,5.0,92.1
+Maharashtra,Solapur,84.5,36.0,67.8,73.1,97.1,40.3,76.4
+Maharashtra,Thane,91.5,55.9,74.7,90.4,99.3,18.4,90.5
+Maharashtra,Wardha,94.0,56.5,80.2,83.9,98.8,9.0,93.0
+Maharashtra,Washim,72.5,42.0,61.5,61.4,97.2,27.7,78.0
+Maharashtra,Yavatmal,89.3,38.9,66.4,71.8,97.2,11.7,80.8
+Meghalaya,East Garo Hills,75.7,40.5,83.9,29.1,97.4,13.7,86.7
+Meghalaya,East Jaintia Hills,47.9,23.0,83.6,26.5,85.1,25.3,76.0
+Meghalaya,East Khasi Hills,70.7,43.5,80.9,47.4,96.6,14.6,93.7
+Meghalaya,North Garo Hills,74.9,38.4,84.9,24.4,97.5,13.2,86.1
+Meghalaya,Ribhoi,67.8,23.1,85.3,21.0,92.1,20.3,89.5
+Meghalaya,South Garo Hills,66.6,38.4,88.4,22.3,98.6,10.2,88.6
+Meghalaya,South West Garo Hills,66.8,33.0,71.4,33.9,95.5,15.3,82.6
+Meghalaya,South West Khasi Hills,57.3,23.4,89.6,11.6,87.9,21.6,85.9
+Meghalaya,West Garo Hills,79.6,45.1,86.3,47.6,94.7,10.4,89.0
+Meghalaya,West Jaintia Hills,32.6,24.7,75.1,20.7,75.4,19.9,80.0
+Meghalaya,West Khasi Hills,48.9,16.4,87.8,8.6,85.0,30.3,87.4
+Manipur,Bishnupur,80.1,48.7,52.6,71.3,98.6,20.9,88.4
+Manipur,Chandel,79.7,43.3,85.2,52.0,99.9,22.3,80.2
+Manipur,Churachandpur,87.4,36.6,81.2,62.3,94.0,10.5,84.2
+Manipur,Imphal East,76.4,49.9,59.5,79.0,98.6,15.2,90.0
+Manipur,Imphal West,94.6,61.9,58.7,88.6,99.4,15.3,92.5
+Manipur,Senapati,84.4,39.6,84.4,50.0,98.8,15.5,81.9
+Manipur,Tamenglong,71.0,33.1,77.9,30.5,93.6,19.9,76.8
+Manipur,Thoubal,81.6,40.7,61.3,74.7,98.6,17.5,85.4
+Manipur,Ukhrul,80.6,49.7,81.4,22.9,95.0,11.1,86.9
+Mizoram,Aizawl,92.7,60.7,96.1,95.4,99.7,3.2,98.9
+Mizoram,Champhai,95.0,47.8,98.3,79.4,100.0,11.0,97.7
+Mizoram,Kolasib,94.3,41.7,96.8,87.5,99.1,13.7,96.9
+Mizoram,Lawngtlai,71.0,32.2,90.3,56.3,89.0,16.0,76.0
+Mizoram,Lunglei,91.4,46.3,95.6,79.9,98.0,4.8,91.6
+Mizoram,Mamit,89.0,40.0,92.7,73.3,97.9,16.8,89.6
+Mizoram,Saiha,83.0,50.2,91.5,83.7,99.7,11.8,95.1
+Mizoram,Serchhip,93.2,43.1,98.2,81.8,99.3,7.2,99.7
+Nagaland,Dimapur,84.9,52.5,81.1,84.2,99.8,4.4,86.6
+Nagaland,Kiphire,69.1,22.0,83.1,16.4,97.9,22.5,73.7
+Nagaland,Kohima,92.6,70.9,87.4,61.7,99.5,1.0,95.2
+Nagaland,Longleng,68.8,23.8,86.6,11.8,99.1,11.0,82.0
+Nagaland,Mokokchung,90.2,55.8,96.7,46.2,97.7,6.0,94.0
+Nagaland,Mon,66.5,24.3,86.4,13.0,96.4,3.0,78.2
+Nagaland,Peren,68.1,35.5,89.4,31.4,98.2,9.1,77.6
+Nagaland,Phek,71.1,39.4,90.1,24.2,99.4,6.5,85.8
+Nagaland,Tuensang,72.8,27.0,92.0,19.7,96.6,10.4,77.8
+Nagaland,Wokha,90.6,45.3,88.5,41.2,99.7,3.2,91.6
+Nagaland,Zunheboto,86.8,40.2,88.9,18.6,99.4,4.0,87.1
+Sikkim,East District,84.8,53.2,85.0,87.6,99.4,9.4,90.1
+Sikkim,North District,75.3,37.7,83.8,65.9,98.9,16.0,81.4
+Sikkim,South District,85.3,45.7,91.7,66.5,99.6,9.9,90.5
+Sikkim,West District,92.4,43.9,88.9,69.8,98.8,14.1,85.7
+Telangana,Adilabad,77.9,41.0,50.8,81.6,99.2,21.4,64.8
+Telangana,Bhadradri Kothagudem,92.9,41.8,75.3,89.2,99.4,20.8,68.7
+Telangana,Hyderabad,94.2,63.2,84.4,99.5,99.9,10.6,83.6
+Telangana,Jagitial,90.2,43.5,76.5,94.7,99.3,28.4,62.4
+Telangana,Jangoan,93.6,44.0,84.3,91.1,99.3,20.3,65.5
+Telangana,Jayashankar Bhupalapally,90.8,36.3,65.6,90.3,99.3,24.9,58.9
+Telangana,Jogulamba Gadwal,77.3,27.4,73.7,86.1,99.8,34.6,45.0
+Telangana,Kamareddy,88.3,35.6,68.2,82.3,99.5,30.8,58.6
+Telangana,Karimnagar,94.1,50.8,78.8,94.9,99.7,11.9,70.3
+Telangana,Khammam,95.4,40.9,84.5,97.1,99.7,35.0,66.3
+Telangana,Komaram Bheem Asifabad,79.6,28.7,54.0,85.8,97.8,25.0,51.7
+Telangana,Mahabubabad,92.8,34.7,68.6,86.6,99.6,28.3,58.0
+Telangana,Mahabubnagar,95.6,40.4,73.7,85.9,99.4,23.4,59.6
+Telangana,Mancherial,88.1,48.8,78.1,93.1,99.6,14.0,69.5
+Telangana,Medak,89.3,39.3,78.2,80.1,99.4,31.8,57.7
+Telangana,Medchal-Malkajgiri,97.1,59.3,86.2,99.0,100.0,10.2,79.5
+Telangana,Nagarkurnool,96.6,36.0,73.2,87.3,99.9,32.1,57.1
+Telangana,Nalgonda,96.9,40.9,76.4,94.6,99.9,28.2,62.6
+Telangana,Nirmal,78.7,40.9,63.6,88.8,99.5,23.3,58.6
+Telangana,Nizamabad,88.8,42.4,72.5,92.4,99.9,23.7,63.1
+Telangana,Peddapalli,93.2,46.6,77.8,96.6,99.5,13.6,73.7
+Telangana,Rajanna Sircilla,92.2,46.4,77.4,96.6,99.8,13.2,64.7
+Telangana,Ranga Reddy,95.3,51.4,81.1,97.0,99.7,29.0,72.1
+Telangana,Sangareddy,92.2,41.5,68.0,81.1,99.6,30.6,63.6
+Telangana,Siddipet,88.4,51.3,84.1,93.2,99.5,19.0,71.0
+Telangana,Suryapet,95.5,42.5,77.9,94.5,99.4,29.5,63.5
+Telangana,Vikarabad,93.3,38.3,66.7,76.0,99.1,39.8,59.3
+Telangana,Wanaparthy,95.5,37.0,75.9,88.9,99.2,32.6,52.1
+Telangana,Warangal Rural,93.5,40.0,74.3,87.8,99.7,22.9,60.1
+Telangana,Warangal Urban,96.4,57.2,81.2,94.6,99.6,22.7,76.9
+Telangana,Yadadri Bhuvanagiri,94.8,48.0,81.9,94.9,99.6,21.6,68.4
+Tripura,Dhalai,63.2,13.9,67.6,34.0,97.7,38.9,71.6
+Tripura,Gomati,71.5,22.8,77.4,47.7,98.8,42.8,77.2
+Tripura,Khowai,69.2,18.9,67.8,41.5,99.0,28.3,80.5
+Tripura,North Tripura,74.2,23.7,74.1,41.6,96.2,34.2,83.1
+Tripura,Sepahijala,68.3,21.7,75.4,37.1,99.0,51.9,79.6
+Tripura,South Tripura,49.6,21.6,68.6,29.4,95.9,46.2,80.3
+Tripura,Unakoti,56.8,18.7,61.8,29.2,96.4,38.0,76.4
+Tripura,West Tripura,81.5,30.9,80.2,65.2,99.8,37.1,86.2
+West Bengal,Bankura,79.0,27.9,49.2,20.8,92.3,45.7,68.3
+West Bengal,Birbhum,79.3,25.8,55.0,28.1,97.8,49.9,70.8
+West Bengal,Dakshin Dinajpur,76.6,30.5,79.0,28.7,96.5,45.6,74.3
+West Bengal,Darjeeling,92.7,41.3,83.0,68.8,98.2,21.2,77.0
+West Bengal,Haora,94.1,40.1,72.9,61.9,99.0,30.4,80.5
+West Bengal,Hugli,86.5,37.0,76.2,54.6,98.4,40.8,77.4
+West Bengal,Jalpaiguri,82.3,33.9,73.2,42.7,97.4,18.7,73.6
+West Bengal,Koch Bihar,83.5,26.7,75.7,25.7,98.2,46.7,79.2
+West Bengal,Kolkata,97.5,55.4,60.9,91.7,99.6,16.7,87.6
+West Bengal,Maldah,83.6,30.0,62.0,29.6,98.1,49.1,72.3
+West Bengal,Murshidabad,85.7,24.2,69.7,30.7,96.7,55.4,67.6
+West Bengal,Nadia,83.4,28.3,78.4,34.2,98.2,39.9,76.2
+West Bengal,North Twenty Four Parganas,89.6,40.7,80.4,58.9,99.5,33.6,85.5
+West Bengal,Paschim Barddhaman,84.4,37.1,71.5,56.3,97.0,31.8,73.5
+West Bengal,Paschim Medinipur,67.3,26.2,58.3,17.5,95.4,55.7,70.9
+West Bengal,Purba Barddhaman,80.4,27.3,64.2,32.1,96.8,50.4,73.2
+West Bengal,Purba Medinipur,78.4,30.9,69.8,17.0,99.0,57.6,77.0
+West Bengal,Puruliya,72.7,26.9,29.2,23.2,88.6,37.0,61.0
+West Bengal,South Twenty Four Parganas,80.3,34.9,70.1,36.2,99.2,41.9,85.6
+West Bengal,Uttar Dinajpur,79.6,29.3,63.8,27.2,96.9,30.3,65.4
