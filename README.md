@@ -144,6 +144,16 @@ LICENSE
 The findings suggest that menstrual hygiene, sanitation infrastructure and women's educational attainment are interconnected dimensions of development. Integrated policy interventions warrant further investigation, particularly through individual-level and longitudinal research.
 
 A concise policy interpretation is available in `policy_brief.md`.
+## Independent Research Reviews
+
+The project has undergone independent academic and quantitative review, examining its research design, econometric methodology, statistical interpretation and policy relevance.
+
+| Reviewer | Review focus | Review |
+|---|---|---|
+| **Dr. Anitha V.** — Assistant Professor, St. Joseph's University | Research design, academic methodology and public policy relevance | [Read academic review](reviews/academic_review.md) |
+| **Sahil Walia** — Alumnus, Delhi School of Economics and Shri Ram College of Commerce | Applied econometrics, statistical methodology and computational reproducibility | [Read econometric review](reviews/econometric_review.md) |
+
+Both reviews were completed on 25 December 2026 in an independent personal capacity and do not constitute institutional endorsements.
 
 ## Citation
 
