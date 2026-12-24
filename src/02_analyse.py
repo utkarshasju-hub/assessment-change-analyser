@@ -123,7 +123,7 @@ std_coefs = zm.params.round(3)
 
 # ------------------------------------------------------------------ 5. figures
 fig, axes = plt.subplots(1, 2, figsize=(10, 4), sharey=True)
-for ax, x, label in [(axes[0], "improved_sanitation", "Households with improved sanitation (%)"),
+for ax, x, label in [(axes[0], "improved_sanitation", "Population with improved household sanitation (%)"),
                      (axes[1], "women_10yr_school", "Women with 10+ years of schooling (%)")]:
     ax.scatter(df[x], df["menstrual_hygiene"], s=12, alpha=0.5, color="#555555")
     b = np.polyfit(df[x], df["menstrual_hygiene"], 1)
