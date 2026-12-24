@@ -1,6 +1,0 @@
-,menstrual_hygiene,improved_sanitation,women_10yr_school,clean_fuel,child_marriage
-menstrual_hygiene,1.0,0.6,0.72,0.67,-0.46
-improved_sanitation,0.6,1.0,0.55,0.39,-0.61
-women_10yr_school,0.72,0.55,1.0,0.58,-0.67
-clean_fuel,0.67,0.39,0.58,1.0,-0.4
-child_marriage,-0.46,-0.61,-0.67,-0.4,1.0
