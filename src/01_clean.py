@@ -59,6 +59,6 @@ def check(wide):
 if __name__ == "__main__":
     wide = load_wide()
     check(wide)
-        Path(OUT).parent.mkdir(parents=True, exist_ok=True)
+    Path(OUT).parent.mkdir(parents=True, exist_ok=True)
     wide.to_csv(OUT, index=False)
     print(f"Saved {OUT}")
