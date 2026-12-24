@@ -1,3 +1,4 @@
-data/
-*.xlsx
+.venv/
 __pycache__/
+*.py[cod]
+data/processed/
